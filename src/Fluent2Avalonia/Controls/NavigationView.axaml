@@ -25,13 +25,15 @@
 
     <ResourceDictionary.ThemeDictionaries>
         <ResourceDictionary x:Key="Default">
-            <StaticResource x:Key="NavigationViewPaneBackground" ResourceKey="SolidBackgroundFillColorTransparentBrush" />
+            <StaticResource x:Key="NavigationViewPaneBackground"
+                            ResourceKey="SolidBackgroundFillColorTransparentBrush" />
             <StaticResource x:Key="NavigationViewContentBackground" ResourceKey="LayerFillColorDefaultBrush" />
             <StaticResource x:Key="NavigationViewContentBorderBrush" ResourceKey="CardStrokeColorDefaultBrush" />
         </ResourceDictionary>
 
         <ResourceDictionary x:Key="Dark">
-            <StaticResource x:Key="NavigationViewPaneBackground" ResourceKey="SolidBackgroundFillColorTransparentBrush" />
+            <StaticResource x:Key="NavigationViewPaneBackground"
+                            ResourceKey="SolidBackgroundFillColorTransparentBrush" />
             <StaticResource x:Key="NavigationViewContentBackground" ResourceKey="LayerFillColorDefaultBrush" />
             <StaticResource x:Key="NavigationViewContentBorderBrush" ResourceKey="CardStrokeColorDefaultBrush" />
         </ResourceDictionary>

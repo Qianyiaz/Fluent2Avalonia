@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
-    <Sdk Name="PublishWithSatoriGC" Version="11.0.0-satori.42242472725.2"/>
     <PropertyGroup>
         <OutputType>WinExe</OutputType>
+        <ImplicitUsings>enable</ImplicitUsings>
         <Features>runtime-async=on</Features>
         <TargetFramework>net11.0</TargetFramework>
     </PropertyGroup>
